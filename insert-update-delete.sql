@@ -57,3 +57,11 @@ WHERE SupplierID = 30;
 SELECT *
 FROM Suppliers
 WHERE SupplierID = 30;
+
+-- 8. List all products
+SELECT *
+FROM Products;
+
+-- 9. List all suppliers
+SELECT *
+FROM Suppliers;
